@@ -128,10 +128,12 @@ http://服务器ip:8848/nacos
 #### 技术社群
 技术交流群  
 
-![输入图片说明](img/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261117172047_92_98.png)
+<img width="212" height="340" alt="微信图片_20261208090729_112_98" src="https://github.com/user-attachments/assets/34bfd0dc-061d-4347-8e28-548ccd635609" />
+
 
 加我私聊  
 
-![输入图片说明](img/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261109113305_84_98.png)
+<img width="156" height="222" alt="微信图片_20261210092711_125_98" src="https://github.com/user-attachments/assets/c6f237de-898b-4c55-a159-e0c1f8314037" />
+
 
 
