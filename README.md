@@ -1,4 +1,4 @@
-# jvs-aps（智能排产）
+<img width="200" height="343" alt="2026年12月15日" src="https://github.com/user-attachments/assets/8f156fa0-ff59-4dc6-872a-16dcee56dd83" /># jvs-aps（智能排产）
 
 
 #### 在线体验地址：
@@ -128,7 +128,9 @@ http://服务器ip:8848/nacos
 #### 技术社群
 技术交流群  
 
-<img width="212" height="340" alt="微信图片_20261208090729_112_98" src="https://github.com/user-attachments/assets/34bfd0dc-061d-4347-8e28-548ccd635609" />
+<img width="200" height="343" alt="2026年12月15日" src="https://github.com/user-attachments/assets/818d47d7-cd0d-4ad9-93db-8f05424a12c8" />
+
+
 
 
 加我私聊  
