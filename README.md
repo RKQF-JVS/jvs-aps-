@@ -1,4 +1,4 @@
-<img width="200" height="343" alt="2026年12月15日" src="https://github.com/user-attachments/assets/8f156fa0-ff59-4dc6-872a-16dcee56dd83" /># jvs-aps（智能排产）
+# jvs-aps（智能排产）
 
 
 #### 在线体验地址：
